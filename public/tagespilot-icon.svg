@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="TagesPilot">
+  <rect width="512" height="512" rx="118" fill="#146B4E"/>
+  <path d="M146 124h220c24 0 44 20 44 44v220H190c-24 0-44-20-44-44V124Z" fill="#F4F2ED"/>
+  <path d="M146 168c0-24 20-44 44-44h176c24 0 44 20 44 44v38H146v-38Z" fill="#16181C"/>
+  <circle cx="207" cy="165" r="12" fill="#F4F2ED"/>
+  <circle cx="349" cy="165" r="12" fill="#F4F2ED"/>
+  <path d="m211 293 34 34 71-78" fill="none" stroke="#146B4E" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+</svg>

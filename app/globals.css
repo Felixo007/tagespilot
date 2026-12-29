@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --canvas: #e8e5de;
+  --paper: #f4f2ed;
+  --sheet: #f8f7f4;
+  --card: #ffffff;
+  --input: #eeece6;
+  --ink: #16181c;
+  --ink-surface: #16181c;
+  --muted-strong: #6b6f76;
+  --muted: #8a8f98;
+  --border: rgba(22, 24, 28, 0.1);
+  --border-strong: rgba(22, 24, 28, 0.18);
+  --green: #146b4e;
+  --green-hover: #0e4d38;
+  --green-soft: #eef4f0;
+  --green-muted: #5d7a6d;
+  --task-soft: #edf4f0;
+  --lesson: #5b6b7f;
+  --cancel: #9b2c3f;
+  --cancel-muted: #8b6068;
+  --cancel-soft: #fbf0f0;
+  --substitution: #7a4bc0;
+  --change: #b4640e;
+  --warning-soft: #fff8ec;
+  --priority: #c2453c;
+  --focus: rgba(20, 107, 78, 0.38);
+  --font-sans: var(--font-schibsted), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+.dark {
+  --canvas: #0d0e10;
+  --paper: #131417;
+  --sheet: #1b1d21;
+  --card: #1b1d21;
+  --input: #24262b;
+  --ink: #f2f1ee;
+  --ink-surface: #101114;
+  --muted-strong: #b0b3b8;
+  --muted: #8d929b;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --green: #5fc79a;
+  --green-hover: #7bd8ae;
+  --green-soft: #19251f;
+  --green-muted: #8ccfb1;
+  --task-soft: #19251f;
+  --lesson: #93a0b1;
+  --cancel: #e88a85;
+  --cancel-muted: #ce8f91;
+  --cancel-soft: #2a1e1f;
+  --substitution: #b69be0;
+  --change: #e8c07a;
+  --warning-soft: #2b261c;
+  --priority: #ed817a;
+  --focus: rgba(95, 199, 154, 0.42);
+}
+
+@theme inline {
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--canvas);
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+[role="button"] {
+  touch-action: manipulation;
+}
+
+::selection {
+  background: rgba(20, 107, 78, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

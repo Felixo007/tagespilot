@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="TagesPilot">
+  <rect width="512" height="512" fill="#146B4E"/>
+  <rect x="112" y="104" width="288" height="304" rx="70" fill="#F4F2ED"/>
+  <path d="M112 174c0-39 31-70 70-70h148c39 0 70 31 70 70v34H112v-34Z" fill="#16181C"/>
+  <path d="m202 295 35 35 76-84" fill="none" stroke="#146B4E" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+</svg>
